@@ -1,6 +1,6 @@
 # Variables de entorno y secretos (Tokens de HubSpot / APIs)
-.env
-.env.*
+#.env
+#.env.*
 !.env.example
 
 # Dependencias de Node.js y Python (por si usas scripts locales en el futuro)
